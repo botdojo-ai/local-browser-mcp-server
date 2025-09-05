@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "local-browser": {
+      "command": "node",
+      "args": ["/Users/paulhenry/ys/localbrowser/mcp-http-bridge.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
+
